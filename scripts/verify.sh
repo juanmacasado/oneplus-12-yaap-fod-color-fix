@@ -1,4 +1,6 @@
 #!/usr/bin/env sh
+# SPDX-FileCopyrightText: 2026 juanmacasado
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Static verification: required files present, shell syntax valid,
 # no forbidden runtime behavior, and the ZIP builds and tests clean.
 set -eu

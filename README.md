@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml/badge.svg)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/releases/latest)
-[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 
-A minimal, zero-daemon KernelSU/Magisk module that fixes the display color
+A minimal, zero-daemon KernelSU / Magisk module that fixes the display color
 regression triggered by the optical fingerprint-on-display (FOD) sequence on
-the OnePlus 12 (`waffle`).
+the **OnePlus 12 (`waffle`)**.
 
 ## The problem
 
@@ -144,6 +144,11 @@ in the kernel/device-tree display path where FOD gamut bypass and seed
 restoration are handled — see the upstream bug-report summary in
 [docs/TECHNICAL-NOTES.md](docs/TECHNICAL-NOTES.md#upstream-bug-report-summary).
 
+## Related projects
+
+- [YAAP OP12 SUSFS](https://github.com/juanmacasado/YAAP-OP12-SUSFS): hides root mounts from apps on the OnePlus 12 with YAAP.
+- [YAAP Music Visualizer](https://github.com/juanmacasado/yaap-music-visualizer): album artwork and an audio visualizer on the lock screen of YAAP on the OnePlus 12.
+
 ## Disclaimer
 
 This project requires a rooted device and writes to a kernel sysfs interface.
@@ -153,6 +158,8 @@ project.
 
 ## License
 
-Copyright (C) 2026 juanmacasado. Licensed under the [GNU General Public License v3.0 or later](LICENSE). This repository contains only original
-work — no proprietary OnePlus/OPlus binaries, firmware images, or
+Copyright (C) 2026 juanmacasado. Licensed under the [GNU General Public License v3.0 or later](LICENSE). Versions up to v1.0.3 were
+released under the MIT license, which still applies to them.
+
+This repository contains only original work: no proprietary OnePlus/OPlus binaries, firmware images, or
 configuration files are redistributed.

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Deterministic builder for the OP12 FOD Color Fix flashable ZIP.
+# SPDX-FileCopyrightText: 2026 juanmacasado
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Deterministic builder for the OnePlus 12 YAAP FOD Color Fix flashable ZIP.
 
 Reads the version from module/module.prop and produces
 dist/OP12-FOD-Color-Fix-<version>.zip plus a .sha256 file next to it.

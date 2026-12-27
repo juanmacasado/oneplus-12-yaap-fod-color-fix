@@ -1,4 +1,6 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 juanmacasado
+# SPDX-License-Identifier: GPL-3.0-or-later
 # shellcheck disable=SC2034,SC2154
 
 SKIPUNZIP=0
