@@ -26,7 +26,7 @@ if grep -RniE 'setenforce|magiskpolicy|supolicy|ctl\.restart|stop[[:space:]]+sur
 fi
 
 version=$(sed -n 's/^version=//p' "$MODULE/module.prop")
-ZIP="$ROOT/dist/OP12-FOD-Color-Fix-$version.zip"
+ZIP="$ROOT/dist/OnePlus-12-YAAP-FOD-Color-Fix-$version.zip"
 
 python3 "$ROOT/scripts/build.py" >/dev/null
 python3 -m zipfile -t "$ZIP"

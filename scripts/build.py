@@ -4,7 +4,7 @@
 """Deterministic builder for the OnePlus 12 YAAP FOD Color Fix flashable ZIP.
 
 Reads the version from module/module.prop and produces
-dist/OP12-FOD-Color-Fix-<version>.zip plus a .sha256 file next to it.
+dist/OnePlus-12-YAAP-FOD-Color-Fix-<version>.zip plus a .sha256 file next to it.
 The archive uses a fixed timestamp and fixed permissions so the same
 source tree always yields the same bytes.
 """
@@ -39,7 +39,7 @@ def read_prop(key: str) -> str:
 
 def main() -> None:
     version = read_prop("version")
-    out = DIST / f"OP12-FOD-Color-Fix-{version}.zip"
+    out = DIST / f"OnePlus-12-YAAP-FOD-Color-Fix-{version}.zip"
     sha = out.with_suffix(out.suffix + ".sha256")
 
     DIST.mkdir(parents=True, exist_ok=True)

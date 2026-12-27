@@ -3,6 +3,7 @@
 ## Unreleased
 
 - License changed from MIT to GPL-3.0-or-later.
+- The next ZIP is named `OnePlus-12-YAAP-FOD-Color-Fix`, like the repository.
 - Added license headers to every script. No change in what the module does.
 
 ## v1.0.3 — 2026-07-15
