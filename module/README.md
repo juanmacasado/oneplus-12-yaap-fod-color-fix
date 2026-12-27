@@ -64,4 +64,4 @@ does not force Native/Wide AMOLED gamut and does not replace `iris_configs.xml`.
 
 ## Source
 
-<https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix>
+<https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix>

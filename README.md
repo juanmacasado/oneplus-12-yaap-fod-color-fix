@@ -1,7 +1,7 @@
 # OnePlus 12 YAAP FOD Color Fix
 
-[![CI](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml/badge.svg)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/releases/latest)
+[![CI](https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix/actions/workflows/ci.yml/badge.svg)](https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/juanmacasado/oneplus-12-yaap-fod-color-fix)](https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix/releases/latest)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 
 A minimal, zero-daemon KernelSU / Magisk module that fixes the display color
@@ -87,7 +87,7 @@ It coexists cleanly with a separate Native/Wide-AMOLED display-mode module.
 ## Installation
 
 Download the ZIP from the
-[latest release](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/releases/latest)
+[latest release](https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix/releases/latest)
 and install it from your root manager, then reboot.
 
 From a terminal with KernelSU/SukiSU:
@@ -146,8 +146,8 @@ restoration are handled — see the upstream bug-report summary in
 
 ## Related projects
 
-- [OnePlus 12 YAAP SUSFS](https://github.com/juanmacasado/OnePlus-12-YAAP-SUSFS): hides root mounts from apps on the OnePlus 12 with YAAP.
-- [OnePlus 12 YAAP Music Visualizer](https://github.com/juanmacasado/OnePlus-12-YAAP-Music-Visualizer): album artwork and an audio visualizer on the lock screen of YAAP on the OnePlus 12.
+- [OnePlus 12 YAAP SUSFS](https://github.com/juanmacasado/oneplus-12-yaap-susfs): hides root mounts from apps on the OnePlus 12 with YAAP.
+- [OnePlus 12 YAAP Music Visualizer](https://github.com/juanmacasado/oneplus-12-yaap-music-visualizer): album artwork and an audio visualizer on the lock screen of YAAP on the OnePlus 12.
 
 ## Disclaimer
 

@@ -4,4 +4,4 @@ version=v1.0.3
 versionCode=13
 author=juanmacasado
 description=Applies the OnePlus display loading-effect state required to preserve display colors after fingerprint unlock.
-updateJson=https://raw.githubusercontent.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/main/update.json
+updateJson=https://raw.githubusercontent.com/juanmacasado/oneplus-12-yaap-fod-color-fix/main/update.json
