@@ -147,7 +147,7 @@ restoration are handled — see the upstream bug-report summary in
 ## Related projects
 
 - [OnePlus 12 YAAP SUSFS](https://github.com/juanmacasado/OnePlus-12-YAAP-SUSFS): hides root mounts from apps on the OnePlus 12 with YAAP.
-- [YAAP Music Visualizer](https://github.com/juanmacasado/yaap-music-visualizer): album artwork and an audio visualizer on the lock screen of YAAP on the OnePlus 12.
+- [OnePlus 12 YAAP Music Visualizer](https://github.com/juanmacasado/OnePlus-12-YAAP-Music-Visualizer): album artwork and an audio visualizer on the lock screen of YAAP on the OnePlus 12.
 
 ## Disclaimer
 
